@@ -78,28 +78,6 @@ export default function AboutPage() {
         ))}
       </Section>
 
-      <Section id="journal-information" title="Journal Information" wide>
-        <dl className="mt-2 divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
-          {about.journalInfo.map((row) => (
-            <div
-              key={row.label}
-              className="grid gap-1 px-4 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4"
-            >
-              <dt className="text-sm font-medium text-muted-foreground">
-                {row.label}
-              </dt>
-              <dd className="text-sm text-foreground">{row.value || ""}</dd>
-            </div>
-          ))}
-        </dl>
-        <div id="open-access" className="sr-only">
-          Open Access
-        </div>
-        <div id="indexing" className="sr-only">
-          Indexing &amp; Abstracting
-        </div>
-      </Section>
-
       <Section id="institutional-association" title="Institutional Association">
         {about.institutional.map((p) => (
           <p key={p.slice(0, 40)}>{p}</p>

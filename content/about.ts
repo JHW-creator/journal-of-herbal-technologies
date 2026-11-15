@@ -148,7 +148,7 @@ export const about = {
     { label: "Online ISSN", value: "" },
     { label: "Publication Model", value: "Open Access" },
     { label: "Publication Frequency", value: "" },
-    { label: "Publisher", value: "" },
+    { label: "Publisher", value: "Oriental College of Pharmacy" },
     { label: "Article Processing Charges", value: "" },
     { label: "Open Access License", value: "" },
   ],

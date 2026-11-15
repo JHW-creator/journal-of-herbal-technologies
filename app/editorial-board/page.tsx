@@ -18,7 +18,7 @@ function PersonCard({ person }: { person: BoardPerson }) {
         alt={person.imageAlt}
         width={160}
         height={160}
-        className="size-36 rounded-full object-cover sm:size-40"
+        className="size-36 rounded-full object-cover object-top sm:size-40"
       />
       <p className="mt-5 text-xs font-semibold tracking-[0.12em] text-green-forest uppercase">
         {person.role}
@@ -28,6 +28,16 @@ function PersonCard({ person }: { person: BoardPerson }) {
         {person.details.map((line) => (
           <p key={line}>{line}</p>
         ))}
+        {person.email ? (
+          <p>
+            <a
+              href={`mailto:${person.email}`}
+              className="font-medium text-green-forest hover:underline"
+            >
+              {person.email}
+            </a>
+          </p>
+        ) : null}
       </div>
     </article>
   );

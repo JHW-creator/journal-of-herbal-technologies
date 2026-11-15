@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 import {
   ContentPage,
@@ -76,6 +77,37 @@ export default function ContactPage() {
           </p>
         </article>
       </div>
+
+      <section className="mt-10">
+        <article className="flex flex-col items-center rounded-2xl border border-border bg-card px-6 py-8 text-center sm:flex-row sm:items-center sm:gap-8 sm:text-left">
+          <Image
+            src={contact.developer.image}
+            alt={contact.developer.name}
+            width={160}
+            height={160}
+            className="size-36 shrink-0 rounded-full object-cover object-top"
+          />
+          <div>
+            <h2 className="text-2xl font-semibold">{contact.developer.name}</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {contact.developer.role}
+            </p>
+            <p className="mt-3 text-sm">
+              <Email address={contact.developer.email} />
+            </p>
+            <p className="mt-2 text-sm">
+              <a
+                href={contact.developer.portfolio}
+                className="font-medium text-green-forest hover:underline"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {contact.developer.portfolio}
+              </a>
+            </p>
+          </div>
+        </article>
+      </section>
     </ContentPage>
   );
 }

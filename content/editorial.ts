@@ -4,6 +4,7 @@ export type BoardPerson = {
   details: string[];
   image: string;
   imageAlt: string;
+  email?: string;
 };
 
 export const editorial = {
@@ -12,21 +13,23 @@ export const editorial = {
   leadership: [
     {
       role: "Editor in Chief",
-      name: "Dr Vandana Jain",
+      name: "Dr. Vandana Jain",
       details: [
         "Ph.D(Tech)",
         "Principal, Oriental College of Pharmacy, Sector-2, Plot No.3,4,5, Behind Sanpada Railway Station, Sanpada West, Mumbai, Maharashtra 400705, India",
       ],
+      email: "vandana.jain@ocp.edu.in",
       image: "/brand/Editor/Editor-in-Chief.jpeg",
-      imageAlt: "Dr Vandana Jain",
+      imageAlt: "Dr. Vandana Jain",
     },
     {
       role: "Co-Editor in Chief",
       name: "Dr. Yogendra Pal",
       details: [
         "Ph.D., M.Pharm (Pharmaceutical Chemistry)",
-        "Assistant Professor, Oriental College of Pharmacy, Sector-2, Plot No.3,4,5, Behind Sanpada Railway Station, Sanpada West, Mumbai, Maharashtra 400705, India",
+        "Associate Professor, Oriental College of Pharmacy, Sector-2, Plot No.3,4,5, Behind Sanpada Railway Station, Sanpada West, Mumbai, Maharashtra 400705, India",
       ],
+      email: "yogendra.pal@ocp.edu.in",
       image: "/brand/Editor/Co-Editor-in-Chief.jpeg",
       imageAlt: "Dr. Yogendra Pal",
     },
@@ -34,13 +37,14 @@ export const editorial = {
   members: [
     {
       role: "Editorial Board Member",
-      name: "Dr Rashmi Pal",
+      name: "Dr. Rashmi Saxena Pal",
       details: [
         "PhD",
         "Assistant Professor at SIES School of Pharmaceutical Sciences, D-125, MIDC Main Road, near USV Ltd, opp. River Park, TTC Industrial Area, Shiravane, Nerul, Navi Mumbai, Maharashtra 400705, India",
       ],
+      email: "rashmips@sies.edu.in",
       image: "/brand/Editor/Editorial-borad.jpeg",
-      imageAlt: "Dr Rashmi Pal",
+      imageAlt: "Dr. Rashmi Saxena Pal",
     },
     {
       role: "Editorial Board Member",
@@ -49,28 +53,31 @@ export const editorial = {
         "PhD (Tech.)",
         "Senior Scientist, Head of Downstream Process Development, Herbanext Laboratories Inc., Philippines. Negros South Road, Bago, Negros Occidental, Philippines",
       ],
+      email: "rajeshgavit@herbanext.com",
       image: "/brand/Editor/Editorial-borad-2.jpeg",
       imageAlt: "Dr. Rajeshkumar Gavit",
     },
     {
       role: "Editorial Board Member",
-      name: "Prof.(Dr.) Kamaldeep Singh",
+      name: "Prof. (Dr.) Kamaldeep Singh",
       details: [
         "PhD",
         "HOD, Lala Lajpat Rai College of Pharmacy, Moga, Punjab, India.",
       ],
+      email: "kamalmehta86@yahoo.com",
       image: "/brand/Editor/Editorial-borad-3.jpeg",
-      imageAlt: "Prof.(Dr.) Kamaldeep Singh",
+      imageAlt: "Prof. (Dr.) Kamaldeep Singh",
     },
     {
       role: "Editorial Board Member",
-      name: "Rohit Upadhyay",
+      name: "Dr. Rohit Upadhyay",
       details: [
         "PhD",
         "Research Scientist at Tulane University School of Medicine, 1430 Tulane Avenue, New Orleans, Louisiana 70112, USA",
       ],
+      email: "rupadhyay@tulane.edu",
       image: "/brand/Editor/Editorial-borad-4.jpeg",
-      imageAlt: "Rohit Upadhyay",
+      imageAlt: "Dr. Rohit Upadhyay",
     },
     {
       role: "Editorial Board Member",
@@ -79,6 +86,7 @@ export const editorial = {
         "PhD",
         "Professor, Dean, Pharmaceutical Sciences, Gurukula Kangri (Deemed to be University), Haridwar, India",
       ],
+      email: "satyendra.rajput@gkv.ac.in",
       image: "/brand/Editor/Editorial-borad-5.jpeg",
       imageAlt: "Prof. (Dr.) Satyendra K. Rajput",
     },
@@ -89,6 +97,7 @@ export const editorial = {
         "PhD (Tech.), Pharmacognosy",
         "Professor of Pharmacognosy, Bharati Vidyapeeth’s College of Pharmacy, 8, YMCA Marg, Sector 3A, CBD Belapur, Navi Mumbai, Maharashtra 400614, India",
       ],
+      email: "aruna.jadhav@bvcop.in",
       image: "/brand/Editor/Editorial-borad-6.jpeg",
       imageAlt: "Dr. Aruna P. Jadhav",
     },
@@ -99,6 +108,7 @@ export const editorial = {
         "PhD (Pharmaceutical Sciences)",
         "Principal, Indubhai Patel College of Pharmacy and Research Centre, Dharmaj, Anand, Gujarat, India.",
       ],
+      email: "shshukla@rediffmail.com",
       image: "/brand/Editor/Editorial-borad-7.jpeg",
       imageAlt: "Dr. Sangita Shukla",
     },
@@ -109,8 +119,7 @@ export const editorial = {
       name: "Raj Mishra, B Pharm",
       details: [
         "Jr. Key Account Manager",
-        "NOVITIOUS PHARMACEUTICAL PRIVATE LIMITED",
-        "821/810, 8th Floor, Sun Gravitas, Nr. Shyamal Cross Road, Ahmedabad 380015, Gujarat, India",
+        "NOVITIOUS PHARMACEUTICAL PRIVATE LIMITED, 821/810, 8th Floor, Sun Gravitas, Nr. Shyamal Cross Road, Ahmedabad 380015, Gujarat, India",
       ],
       image: "/brand/Editor/tech-editor.jpeg",
       imageAlt: "Raj Mishra",

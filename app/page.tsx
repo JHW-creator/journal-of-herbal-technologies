@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
+import { about } from "@/content/about";
 import { editorial } from "@/content/editorial";
 import { home } from "@/content/home";
 import { homeMetadata } from "@/content/seo";
@@ -60,7 +61,7 @@ export default function HomePage() {
               alt={editorial.leadership[0].imageAlt}
               width={72}
               height={72}
-              className="size-16 shrink-0 rounded-full object-cover sm:size-[4.5rem]"
+              className="size-16 shrink-0 rounded-full object-cover object-top sm:size-[4.5rem]"
             />
             <div>
               <p className="text-base font-semibold sm:text-lg">
@@ -88,6 +89,25 @@ export default function HomePage() {
             <Link href="/about">Read About JHT</Link>
           </Button>
         </div>
+      </section>
+
+      <section id="journal-information" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-14 sm:px-6">
+        <h2 className="font-display text-3xl font-semibold tracking-tight">
+          Journal Information
+        </h2>
+        <dl className="mt-6 divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
+          {about.journalInfo.map((row) => (
+            <div
+              key={row.label}
+              className="grid gap-1 px-4 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4"
+            >
+              <dt className="text-sm font-medium text-muted-foreground">
+                {row.label}
+              </dt>
+              <dd className="text-sm text-foreground">{row.value || ""}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
     </div>
   );
