@@ -67,7 +67,8 @@ export default function HomePage() {
               {siteTagline}
             </p>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-foreground/75 sm:text-base">
-              {home.intro}
+              A peer-reviewed, open-access journal dedicated to advancing
+              research in herbal sciences and technology.
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-6">
               {/* Existing Explore Articles Button */}
@@ -76,16 +77,14 @@ export default function HomePage() {
                 className="inline-flex items-center gap-2 rounded-md bg-green-800 px-5 py-3 text-sm font-semibold text-white hover:bg-green-900 transition"
               >
                 Explore Latest Articles
-                <ArrowRight size={17} />
               </Link>
 
-              {/* Submission Process Link */}
+              {/* Submit Manuscript Button */}
               <Link
-                href="/submission"
-                className="inline-flex items-center gap-1 text-sm font-medium text-green-900 hover:underline"
+                href="/for-authors/submission"
+                className="inline-flex items-center gap-2 rounded-md border border-green-800 px-5 py-3 text-sm font-semibold text-green-900 hover:bg-green-50 transition"
               >
-                Submission Process
-                <ArrowUpRight size={15} />
+                Submit Manuscript
               </Link>
             </div>
           </div>
@@ -148,9 +147,45 @@ export default function HomePage() {
               <dt className="font-medium text-foreground">ISSN</dt>
               <dd className="text-muted-foreground">XXXX-XXXX</dd>
             </div>
+            <div>
+              <dt className="font-medium text-foreground">Starting Year</dt>
+              <dd className="text-muted-foreground">2026</dd>
+            </div>
+
+            <div>
+              <dt className="font-medium text-foreground">Subject</dt>
+              <dd className="text-muted-foreground">
+                Herbal Sciences and Technology
+              </dd>
+            </div>
+
+            <div>
+              <dt className="font-medium text-foreground">Language</dt>
+              <dd className="text-muted-foreground">English</dd>
+            </div>
+
+            <div>
+              <dt className="font-medium text-foreground">
+                Publication Format
+              </dt>
+              <dd className="text-muted-foreground">Online</dd>
+            </div>
+
+            <div>
+              <dt className="font-medium text-foreground">Mobile No.</dt>
+              <dd className="text-muted-foreground">
+                <a href="tel:+918097240282" className="hover:text-green-forest">
+                  +91 80972 40282
+                </a>
+                {" / "}
+                <a href="tel:+918652672073" className="hover:text-green-forest">
+                  +91 86526 72073
+                </a>
+              </dd>
+            </div>
           </dl>
           <Link
-            href="/about"
+            href="/contact"
             className="mt-4 inline-block text-sm font-medium text-green-forest hover:underline"
           >
             Read More
