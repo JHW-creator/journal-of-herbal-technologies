@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { BookOpen, LockOpen, ShieldCheck } from "lucide-react";
+import {
+  BookOpen,
+  CalendarDays,
+  Copyright,
+  LockOpen,
+  ShieldCheck,
+  Megaphone,
+} from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { about } from "@/content/about";
@@ -15,9 +22,11 @@ export const metadata: Metadata = homeMetadata;
 const chief = editorial.leadership[0];
 
 const highlights = [
-  { icon: BookOpen, label: "ISSN", value: "XXXXXX" },
-  { icon: ShieldCheck, label: "Peer-Reviewed", value: "Scholarly journal" },
-  { icon: LockOpen, label: "Open Access", value: "Publication model" },
+  { icon: BookOpen, label: "ISSN", value: "2583-XXXX" },
+  { icon: CalendarDays, label: "Published", value: "Monthly" },
+  { icon: ShieldCheck, label: "Peer-Reviewed", value: "" },
+  { icon: LockOpen, label: "Open Access", value: "" },
+  { icon: Copyright, label: "No Publication Charges", value: "" },
 ];
 
 const timelines = [
@@ -148,55 +157,103 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section className="bg-[#f3f7f1]">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
-          <article>
+      <section className="relative overflow-hidden bg-[#f3f7f1]">
+        {/* Decorative herbal leaves - left */}
+        <div
+          className="pointer-events-none absolute -left-8 bottom-0 z-0 h-32 w-32 opacity-70 sm:h-40 sm:w-40 lg:h-48 lg:w-48"
+          aria-hidden="true"
+        >
+          <Image
+            src="/brand/herbal-leaves.jpg"
+            alt=""
+            fill
+            sizes="(max-width: 640px) 128px, (max-width: 1024px) 160px, 192px"
+            className="object-contain object-left-bottom"
+          />
+        </div>
+
+        {/* Decorative herbal leaves - right */}
+        <div
+          className="pointer-events-none absolute -right-8 bottom-0 z-0 h-32 w-32 rotate-180 opacity-70 sm:h-40 sm:w-40 lg:h-48 lg:w-48"
+          aria-hidden="true"
+        >
+          <Image
+            src="/brand/herbal-leaves.jpg"
+            alt=""
+            fill
+            sizes="(max-width: 640px) 128px, (max-width: 1024px) 160px, 192px"
+            className="object-contain object-left-bottom"
+          />
+        </div>
+
+        <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-8 sm:px-6 md:grid-cols-3 md:gap-0">
+          {/* About the Journal */}
+          <article className="min-w-0 md:pr-6">
             <h2 className="text-lg font-semibold text-green-deep">
               About the Journal
             </h2>
+
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               {home.aboutTeaser}
             </p>
+
             <Link
               href="/about"
               className="mt-3 inline-block text-sm font-medium text-green-forest hover:underline"
             >
-              Read More
+              Read More →
             </Link>
           </article>
 
-          <article className="flex gap-3">
+          {/* Editorial Leadership */}
+          <article className="flex min-w-0 gap-4 border-t border-green-forest/30 pt-6 md:border-l md:border-t-0 md:px-6 md:pt-0">
             <Image
               src={chief.image}
               alt={chief.imageAlt}
               width={72}
-              height={72}
-              className="size-16 shrink-0 rounded-full object-cover object-top"
+              height={80}
+              sizes="72px"
+              className="h-20 w-[4.5rem] shrink-0 rounded-sm object-cover object-top"
             />
-            <div>
+
+            <div className="min-w-0">
               <h2 className="text-lg font-semibold text-green-deep">
                 Editorial Leadership
               </h2>
+
               <p className="mt-2 text-sm text-muted-foreground">{chief.role}</p>
+
               <p className="text-sm font-semibold text-foreground">
                 {chief.name}
               </p>
+
               <Link
                 href="/editorial-board"
                 className="mt-2 inline-block text-sm font-medium text-green-forest hover:underline"
               >
-                View Editorial Board
+                View Editorial Board →
               </Link>
             </div>
           </article>
 
-          <article>
-            <h2 className="text-lg font-semibold text-green-deep">
-              Announcements
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-              Call for Papers: Special Issue on Herbal Drug Delivery
-            </p>
+          {/* Announcements */}
+          <article className="min-w-0 border-t border-green-forest/30 pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+            <div className="flex items-start gap-3">
+              <Megaphone
+                className="mt-1 size-6 shrink-0 text-green-forest"
+                aria-hidden="true"
+              />
+
+              <div className="min-w-0">
+                <h2 className="text-lg font-semibold text-green-deep">
+                  Announcements
+                </h2>
+
+                <p className="mt-3 text-sm leading-relaxed text-foreground/80">
+                  Call for Papers: Special Issue on Herbal Drug Delivery
+                </p>
+              </div>
+            </div>
           </article>
         </div>
       </section>
