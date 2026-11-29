@@ -50,10 +50,12 @@ export default function SubmissionPage() {
             </a>
           </strong>
         </p>
-        <p>
-          Submissions should be made with the completed checklist, manuscript
-          and figures in jpg format separately.
-        </p>
+        <strong>
+          <p>
+            Submissions should be made with the completed checklist, manuscript
+            in word format and figures in jpg format separately.
+          </p>
+        </strong>
       </div>
     </ContentPage>
   );

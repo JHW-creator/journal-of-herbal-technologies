@@ -23,12 +23,14 @@ function PersonCard({ person }: { person: BoardPerson }) {
       <p className="mt-5 text-xs font-semibold tracking-[0.12em] text-green-forest uppercase">
         {person.role}
       </p>
-      <h3 className="mt-2 text-xl font-semibold text-foreground">{person.name}</h3>
+      <h3 className="mt-2 text-xl font-semibold text-foreground">
+        {person.name}
+      </h3>
       <div className="mt-3 space-y-2 text-sm leading-relaxed text-muted-foreground">
         {person.details.map((line) => (
           <p key={line}>{line}</p>
         ))}
-        {person.email ? (
+        {person.email ?
           <p>
             <a
               href={`mailto:${person.email}`}
@@ -37,7 +39,7 @@ function PersonCard({ person }: { person: BoardPerson }) {
               {person.email}
             </a>
           </p>
-        ) : null}
+        : null}
       </div>
     </article>
   );
@@ -62,7 +64,7 @@ export default function EditorialBoardPage() {
         </div>
       </Section>
 
-      <Section title="Managing and Technical Editor" wide>
+      <Section title="Managing and Technical Editors" wide>
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {editorial.managing.map((person) => (
             <PersonCard key={person.name} person={person} />
