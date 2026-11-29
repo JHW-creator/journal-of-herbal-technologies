@@ -51,7 +51,7 @@ export default function SubmissionPage() {
           </strong>
         </p>
         <strong>
-          <p>
+          <p className="mt-4">
             Submissions should be made with the completed checklist, manuscript
             in word format and figures in jpg format separately.
           </p>
