@@ -33,10 +33,22 @@ const journalFacts = about.journalInfo.filter((row) => row.value);
 export default function HomePage() {
   return (
     <div>
-      <section className="relative overflow-hidden bg-[#e7f3e4]">
-        <div className="mx-auto grid max-w-6xl items-center gap-6 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[1.05fr_0.95fr] lg:py-12">
-          <div>
-            <h1 className="max-w-xl text-4xl font-semibold tracking-tight text-balance text-green-deep sm:text-5xl">
+      <section className="relative overflow-hidden">
+        <Image
+          src="/brand/home-banner.png"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[70%_center]"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-r from-[#f4fbe8]/90 via-[#f4fbe8]/55 to-transparent"
+          aria-hidden
+        />
+        <div className="relative mx-auto flex min-h-[22rem] max-w-6xl items-center px-4 py-12 sm:min-h-[26rem] sm:px-6 sm:py-16 lg:min-h-[28rem]">
+          <div className="max-w-xl">
+            <h1 className="text-4xl font-semibold tracking-tight text-balance text-green-deep sm:text-5xl">
               {siteName}
             </h1>
             <p className="mt-3 max-w-lg text-lg text-foreground/80 italic sm:text-xl">
@@ -51,14 +63,6 @@ export default function HomePage() {
               </Button>
             </div>
           </div>
-          <Image
-            src="/brand/home-banner.png"
-            alt="Mortar, medicinal herbs, and laboratory glassware"
-            width={960}
-            height={640}
-            priority
-            className="h-auto w-full"
-          />
         </div>
       </section>
 
