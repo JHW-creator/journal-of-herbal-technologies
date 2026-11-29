@@ -8,6 +8,9 @@ import {
   LockOpen,
   ShieldCheck,
   Megaphone,
+  ArrowRight,
+  Upload,
+  ArrowUpRight,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -22,8 +25,8 @@ export const metadata: Metadata = homeMetadata;
 const chief = editorial.leadership[0];
 
 const highlights = [
-  { icon: BookOpen, label: "ISSN", value: "2583-XXXX" },
-  { icon: CalendarDays, label: "Published", value: "Monthly" },
+  { icon: BookOpen, label: "ISSN: ", value: "XXXX-XXXX" },
+  { icon: CalendarDays, label: "Published: ", value: "Monthly" },
   { icon: ShieldCheck, label: "Peer-Reviewed", value: "" },
   { icon: LockOpen, label: "Open Access", value: "" },
   { icon: Copyright, label: "No Publication Charges", value: "" },
@@ -66,10 +69,24 @@ export default function HomePage() {
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-foreground/75 sm:text-base">
               {home.intro}
             </p>
-            <div className="mt-6">
-              <Button asChild>
-                <Link href="/articles">Explore Articles</Link>
-              </Button>
+            <div className="flex flex-wrap items-center gap-4 mt-6">
+              {/* Existing Explore Articles Button */}
+              <Link
+                href="/articles"
+                className="inline-flex items-center gap-2 rounded-md bg-green-800 px-5 py-3 text-sm font-semibold text-white hover:bg-green-900 transition"
+              >
+                Explore Latest Articles
+                <ArrowRight size={17} />
+              </Link>
+
+              {/* Submission Process Link */}
+              <Link
+                href="/submission"
+                className="inline-flex items-center gap-1 text-sm font-medium text-green-900 hover:underline"
+              >
+                Submission Process
+                <ArrowUpRight size={15} />
+              </Link>
             </div>
           </div>
         </div>
@@ -129,7 +146,7 @@ export default function HomePage() {
             ))}
             <div>
               <dt className="font-medium text-foreground">ISSN</dt>
-              <dd className="text-muted-foreground">XXXXXX</dd>
+              <dd className="text-muted-foreground">XXXX-XXXX</dd>
             </div>
           </dl>
           <Link
@@ -164,7 +181,7 @@ export default function HomePage() {
           aria-hidden="true"
         >
           <Image
-            src="/brand/herbal-leaves.jpg"
+            src="/brand/herbal-leaves.png"
             alt=""
             fill
             sizes="(max-width: 640px) 128px, (max-width: 1024px) 160px, 192px"
