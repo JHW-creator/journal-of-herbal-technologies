@@ -40,13 +40,15 @@ export default function SubmissionPage() {
 
       <div className="prose-jht mt-10">
         <p>
-          Submissions are accepted via email at our official email id:{" "}
-          <a
-            href="mailto:journalofherbaltechnologies@gmail.com"
-            className="font-medium text-green-forest hover:underline"
-          >
-            journalofherbaltechnologies@gmail.com
-          </a>
+          <strong>
+            Submissions are accepted via email at our official email id:{" "}
+            <a
+              href="mailto:journalofherbaltechnologies@gmail.com"
+              className="font-medium text-green-forest hover:underline"
+            >
+              journalofherbaltechnologies@gmail.com
+            </a>
+          </strong>
         </p>
         <p>
           Submissions should be made with the completed checklist, manuscript

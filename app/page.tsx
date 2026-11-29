@@ -67,8 +67,7 @@ export default function HomePage() {
               {siteTagline}
             </p>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-foreground/75 sm:text-base">
-              A peer-reviewed, open-access journal dedicated to advancing
-              research in herbal sciences and technology.
+              {home.intro}
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-6">
               {/* Existing Explore Articles Button */}
@@ -134,7 +133,8 @@ export default function HomePage() {
             Journal Information
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-foreground/80">
-            {home.intro}
+            A peer-reviewed, open-access journal dedicated to advancing research
+            in herbal sciences and technology.
           </p>
           <dl className="mt-4 space-y-2 text-sm">
             {journalFacts.map((row) => (
