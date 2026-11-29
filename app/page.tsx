@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { BookOpen, LockOpen, ShieldCheck } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { about } from "@/content/about";
@@ -11,103 +12,189 @@ import { siteName, siteTagline } from "@/content/site";
 
 export const metadata: Metadata = homeMetadata;
 
+const chief = editorial.leadership[0];
+
+const highlights = [
+  { icon: BookOpen, label: "ISSN", value: "XXXXXX" },
+  { icon: ShieldCheck, label: "Peer-Reviewed", value: "Scholarly journal" },
+  { icon: LockOpen, label: "Open Access", value: "Publication model" },
+];
+
+const timelines = [
+  { value: "7 days", label: "Assign editorial" },
+  { value: "15 days", label: "Editorial decision" },
+  { value: "30 days", label: "Submission to decision after review" },
+  { value: "15 days", label: "Submission to acceptance" },
+  { value: "7 days", label: "Acceptance to online publication" },
+];
+
+const journalFacts = about.journalInfo.filter((row) => row.value);
+
 export default function HomePage() {
   return (
     <div>
-      <section>
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-          <h1 className="font-display text-4xl font-semibold tracking-tight text-balance sm:text-6xl sm:leading-[1.05]">
-            {siteName}
-          </h1>
-          <p className="mt-5 max-w-2xl font-display text-xl text-foreground/75 italic sm:text-2xl">
-            {siteTagline}
-          </p>
-          <p className="mt-6 max-w-3xl text-base leading-relaxed text-foreground/90 sm:text-lg">
-            {home.intro}
-          </p>
-          <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            {home.platform}
-          </p>
-          <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
-            <Button asChild size="lg" variant="default" className="w-full sm:w-auto">
-              <Link href="/about">Explore JHT</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
-              <Link href="/for-authors">Submit Manuscript</Link>
-            </Button>
-            <Button asChild size="lg" variant="soft" className="w-full sm:w-auto">
-              <Link href="/articles">Explore Articles</Link>
-            </Button>
+      <section className="relative overflow-hidden bg-[#e7f3e4]">
+        <div className="mx-auto grid max-w-6xl items-center gap-6 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-[1.05fr_0.95fr] lg:py-12">
+          <div>
+            <h1 className="max-w-xl text-4xl font-semibold tracking-tight text-balance text-green-deep sm:text-5xl">
+              {siteName}
+            </h1>
+            <p className="mt-3 max-w-lg text-lg text-foreground/80 italic sm:text-xl">
+              {siteTagline}
+            </p>
+            <p className="mt-4 max-w-lg text-sm leading-relaxed text-foreground/75 sm:text-base">
+              {home.intro}
+            </p>
+            <div className="mt-6">
+              <Button asChild>
+                <Link href="/articles">Explore Articles</Link>
+              </Button>
+            </div>
           </div>
+          <Image
+            src="/brand/home-banner.png"
+            alt="Mortar, medicinal herbs, and laboratory glassware"
+            width={960}
+            height={640}
+            priority
+            className="h-auto w-full"
+          />
         </div>
       </section>
 
-      <section className="bg-green-deep text-primary-foreground">
-        <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-3">
-            <p className="text-base font-semibold sm:text-lg">
-              {editorial.leadership[0].role}
-            </p>
+      <section className="border-y border-border bg-card">
+        <ul className="mx-auto grid max-w-6xl gap-4 px-4 py-5 sm:grid-cols-3 sm:px-6">
+          {highlights.map((item) => (
+            <li key={item.label} className="flex items-center gap-3">
+              <item.icon
+                className="size-5 shrink-0 text-green-forest"
+                aria-hidden
+              />
+              <p className="text-sm">
+                <span className="font-semibold text-foreground">
+                  {item.label}
+                </span>
+                <span className="text-muted-foreground"> {item.value}</span>
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[7fr_3fr] lg:py-12">
+        <div>
+          <div className="flex items-center justify-between gap-4 border-b border-green-forest/30 pb-2">
+            <h2 className="text-2xl font-semibold text-green-deep">
+              Latest Articles
+            </h2>
             <Link
-              href="/editorial-board"
-              className="text-sm underline-offset-4 hover:underline"
+              href="/articles"
+              className="text-sm text-green-forest hover:underline"
             >
-              View full editorial board
+              View All Articles
             </Link>
           </div>
-          <div className="mt-5 flex items-center gap-4">
-            <Image
-              src={editorial.leadership[0].image}
-              alt={editorial.leadership[0].imageAlt}
-              width={72}
-              height={72}
-              className="size-16 shrink-0 rounded-full object-cover object-top sm:size-[4.5rem]"
-            />
-            <div>
-              <p className="text-base font-semibold sm:text-lg">
-                {editorial.leadership[0].name}, {editorial.leadership[0].details[0]}
-              </p>
-              <p className="mt-1 text-sm leading-relaxed text-primary-foreground/90">
-                {editorial.leadership[0].details[1]}
-              </p>
-            </div>
-          </div>
+          <p className="mt-8 text-base text-muted-foreground">Coming soon</p>
         </div>
+
+        <aside
+          id="journal-information"
+          className="scroll-mt-28 rounded-xl bg-green-mist/70 p-5"
+        >
+          <h2 className="text-xl font-semibold text-green-deep">
+            Journal Information
+          </h2>
+          <p className="mt-3 text-sm leading-relaxed text-foreground/80">
+            {home.intro}
+          </p>
+          <dl className="mt-4 space-y-2 text-sm">
+            {journalFacts.map((row) => (
+              <div key={row.label}>
+                <dt className="font-medium text-foreground">{row.label}</dt>
+                <dd className="text-muted-foreground">{row.value}</dd>
+              </div>
+            ))}
+            <div>
+              <dt className="font-medium text-foreground">ISSN</dt>
+              <dd className="text-muted-foreground">XXXXXX</dd>
+            </div>
+          </dl>
+          <Link
+            href="/about"
+            className="mt-4 inline-block text-sm font-medium text-green-forest hover:underline"
+          >
+            Read More
+          </Link>
+        </aside>
       </section>
 
-      <section className="border-t border-border bg-card">
-        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-14 sm:px-6 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-semibold tracking-tight">
+      <section className="border-y border-border bg-card">
+        <ul className="mx-auto grid max-w-6xl gap-6 px-4 py-6 sm:grid-cols-2 sm:px-6 lg:grid-cols-5">
+          {timelines.map((item) => (
+            <li
+              key={item.label}
+              className="border-l-2 border-green-forest pl-3"
+            >
+              <p className="text-lg font-semibold text-foreground">
+                {item.value}
+              </p>
+              <p className="mt-1 text-sm text-muted-foreground">{item.label}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="bg-[#f3f7f1]">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
+          <article>
+            <h2 className="text-lg font-semibold text-green-deep">
               About the Journal
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               {home.aboutTeaser}
             </p>
-          </div>
-          <Button asChild variant="forest" size="lg" className="w-full shrink-0 sm:w-auto">
-            <Link href="/about">Read About JHT</Link>
-          </Button>
-        </div>
-      </section>
-
-      <section id="journal-information" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-14 sm:px-6">
-        <h2 className="font-display text-3xl font-semibold tracking-tight">
-          Journal Information
-        </h2>
-        <dl className="mt-6 divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
-          {about.journalInfo.map((row) => (
-            <div
-              key={row.label}
-              className="grid gap-1 px-4 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4"
+            <Link
+              href="/about"
+              className="mt-3 inline-block text-sm font-medium text-green-forest hover:underline"
             >
-              <dt className="text-sm font-medium text-muted-foreground">
-                {row.label}
-              </dt>
-              <dd className="text-sm text-foreground">{row.value || ""}</dd>
+              Read More
+            </Link>
+          </article>
+
+          <article className="flex gap-3">
+            <Image
+              src={chief.image}
+              alt={chief.imageAlt}
+              width={72}
+              height={72}
+              className="size-16 shrink-0 rounded-full object-cover object-top"
+            />
+            <div>
+              <h2 className="text-lg font-semibold text-green-deep">
+                Editorial Leadership
+              </h2>
+              <p className="mt-2 text-sm text-muted-foreground">{chief.role}</p>
+              <p className="text-sm font-semibold text-foreground">
+                {chief.name}
+              </p>
+              <Link
+                href="/editorial-board"
+                className="mt-2 inline-block text-sm font-medium text-green-forest hover:underline"
+              >
+                View Editorial Board
+              </Link>
             </div>
-          ))}
-        </dl>
+          </article>
+
+          <article>
+            <h2 className="text-lg font-semibold text-green-deep">
+              Announcements
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/80">
+              Call for Papers: Special Issue on Herbal Drug Delivery
+            </p>
+          </article>
+        </div>
       </section>
     </div>
   );

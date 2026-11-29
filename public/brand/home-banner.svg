@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none" role="img" aria-label="Herbal laboratory still life">
+  <rect width="960" height="640" fill="#E7F3E4"/>
+  <ellipse cx="760" cy="250" rx="280" ry="220" fill="#D5E8CF"/>
+  <path d="M40 520c80-40 120-160 210-170 20 90-30 160-90 190-70 20-140 10-120-20Z" fill="#7FA86A"/>
+  <path d="M120 470c40-90 130-150 200-120-20 80-80 130-150 140-40 6-70-4-50-20Z" fill="#5E8A4C"/>
+  <path d="M70 400c60-20 90-80 140-70-10 50-50 80-100 84-30 2-50-6-40-14Z" fill="#8FB57A"/>
+  <ellipse cx="430" cy="470" rx="150" ry="28" fill="#C5D9BE"/>
+  <path d="M360 300c40 20 70 80 78 150h-150c8-70 32-130 72-150Z" fill="#F7FBF6" stroke="#D5E4D0" stroke-width="4"/>
+  <ellipse cx="364" cy="300" rx="78" ry="22" fill="#F4F8F2" stroke="#D5E4D0" stroke-width="4"/>
+  <path d="M500 210c18 8 28 40 24 90l-48 8c2-48 8-86 24-98Z" fill="#F7FBF6" stroke="#D5E4D0" stroke-width="4"/>
+  <path d="M390 250c10-40 40-70 70-60 8 30-10 70-36 86-20-8-36-14-34-26Z" fill="#3F7348"/>
+  <path d="M430 230c16-36 48-52 70-36 2 28-22 58-46 68-16-10-26-20-24-32Z" fill="#2F5D3A"/>
+  <path d="M360 270c-8-36 10-70 40-74 8 26-4 56-24 70-10-2-18 2-16 4Z" fill="#6B9A58"/>
+  <path d="M620 360c30 8 48 70 40 130H560c6-60 28-112 60-130Z" fill="#E8F4F0" stroke="#C9DDD4" stroke-width="3"/>
+  <path d="M700 250c22 6 36 50 30 110h-70c4-56 16-96 40-110Z" fill="#E8F4F0" stroke="#C9DDD4" stroke-width="3"/>
+  <path d="M760 300c16 4 26 36 22 80h-50c3-40 12-70 28-80Z" fill="#E8F4F0" stroke="#C9DDD4" stroke-width="3"/>
+  <ellipse cx="640" cy="490" rx="70" ry="10" fill="#B7D0C4"/>
+  <path d="M600 390h80v70c0 16-18 28-40 28s-40-12-40-28v-70Z" fill="#D7EFE4" stroke="#B7D4C6"/>
+  <path d="M820 180c-30 20-20 70 10 80 40-10 50-60 20-80-8 16-20 16-30 0Z" fill="#4E7C43"/>
+  <path d="M860 220c20 30-10 60-40 50 10-30 10-50 40-50Z" fill="#6B9A58"/>
+</svg>
