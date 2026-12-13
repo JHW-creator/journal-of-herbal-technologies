@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
-import {
-  ContentPage,
-  PageHeader,
-} from "@/components/layout/PageChrome";
+import { ContentPage, PageHeader } from "@/components/layout/PageChrome";
 import { contact } from "@/content/contact";
 import { contactMetadata } from "@/content/seo";
 
@@ -59,7 +56,7 @@ export default function ContactPage() {
           </p>
         </article>
 
-        <article className="rounded-2xl border border-border bg-card p-6">
+        {/* <article className="rounded-2xl border border-border bg-card p-6">
           <h2 className="font-display text-2xl font-semibold">
             {contact.publisher.title}
           </h2>
@@ -75,7 +72,7 @@ export default function ContactPage() {
           <p className="mt-1 text-sm leading-relaxed text-foreground">
             {contact.publisher.address}
           </p>
-        </article>
+        </article> */}
       </div>
 
       <section className="mt-10">
