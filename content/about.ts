@@ -145,7 +145,7 @@ export const about = {
     // { label: "ISSN", value: "" },
     { label: "Online ISSN", value: "" },
     { label: "Publication Model", value: "Open Access" },
-    { label: "Publication Frequency", value: "Semiannual" },
+    { label: "Publication Frequency", value: "Semiannual (2 issues per year)" },
     // { label: "Publisher", value: "Oriental College of Pharmacy" },
     { label: "Article Processing Charges", value: "" },
     { label: "Open Access License", value: "" },

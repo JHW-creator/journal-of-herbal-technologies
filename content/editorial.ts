@@ -19,7 +19,7 @@ export const editorial = {
         "Principal, Oriental College of Pharmacy, Sector-2, Plot No.3,4,5, Behind Sanpada Railway Station, Sanpada West, Mumbai, Maharashtra 400705, India",
       ],
       email: "vandana.jain@ocp.edu.in",
-      image: "/brand/Editor/Editor-in-Chief.jpeg",
+      image: "",
       imageAlt: "Dr. Vandana Jain",
     },
     {

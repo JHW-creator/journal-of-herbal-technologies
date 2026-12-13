@@ -143,10 +143,10 @@ export default function HomePage() {
                 <dd className="text-muted-foreground">{row.value}</dd>
               </div>
             ))}
-            <div>
+            {/* <div>
               <dt className="font-medium text-foreground">Frequency</dt>
               <dd className="text-muted-foreground">Semiannual</dd>
-            </div>
+            </div> */}
             <div>
               <dt className="font-medium text-foreground">Starting Year</dt>
               <dd className="text-muted-foreground">2027</dd>
