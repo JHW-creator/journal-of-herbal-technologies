@@ -91,7 +91,7 @@ export default function HomePage() {
       </section>
 
       <section className="border-y border-border bg-card">
-        <ul className="mx-auto grid max-w-6xl grid-cols-2 items-center gap-x-4 gap-y-4 px-4 py-5 sm:grid-cols-3 sm:px-6 lg:grid-cols-5 lg:gap-6">
+        <ul className="mx-auto grid max-w-6xl grid-cols-2 items-center gap-x-4 gap-y-4 px-4 py-5 sm:grid-cols-3 sm:px-6 lg:grid-cols-4 lg:gap-6">
           {highlights.map((item) => (
             <li key={item.label} className="flex items-center gap-3">
               <item.icon
@@ -194,7 +194,7 @@ export default function HomePage() {
       </section>
 
       <section className="border-y border-border bg-card">
-        <ul className="mx-auto grid max-w-6xl gap-6 px-4 py-6 sm:grid-cols-2 sm:px-6 lg:grid-cols-5">
+        <ul className="mx-auto grid max-w-6xl gap-6 px-4 py-6 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
           {timelines.map((item) => (
             <li
               key={item.label}

@@ -72,13 +72,10 @@ export default function ContactPage() {
           <p className="mt-1 text-sm leading-relaxed text-foreground">
             {contact.publisher.address}
           </p>
-          <p className="mt-1 text-sm leading-relaxed text-foreground">
-            {contact.publisher.address2}
-          </p>
-          <p className="mt-1 text-sm leading-relaxed text-foreground">
+          <p className="mt-1 text-base font-medium text-foreground">
             {contact.publisher.name2}
           </p>
-          <p className="mt-1 text-sm leading-relaxed text-foreground">
+          <p className="mt-4 text-sm text-muted-foreground">
             {contact.publisher.address2}
           </p>
         </article>
