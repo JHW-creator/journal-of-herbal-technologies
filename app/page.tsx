@@ -25,8 +25,8 @@ export const metadata: Metadata = homeMetadata;
 const chief = editorial.leadership[0];
 
 const highlights = [
-  { icon: BookOpen, label: "ISSN: ", value: "XXXX-XXXX" },
-  { icon: CalendarDays, label: "Published: ", value: "Monthly" },
+  // { icon: BookOpen, label: "ISSN: ", value: "XXXX-XXXX" },
+  { icon: CalendarDays, label: "Published: ", value: "Semiannual" },
   { icon: ShieldCheck, label: "Peer-Reviewed", value: "" },
   { icon: LockOpen, label: "Open Access", value: "" },
   { icon: Copyright, label: "No Publication Charges", value: "" },
@@ -34,9 +34,9 @@ const highlights = [
 
 const timelines = [
   { value: "7 days", label: "Assign editorial" },
-  { value: "15 days", label: "Editorial decision" },
-  { value: "30 days", label: "Submission to decision after review" },
-  { value: "15 days", label: "Submission to acceptance" },
+  { value: "7 days", label: "Submission to first decision" },
+  { value: "30 days", label: "Submission to peer-review decision" },
+  { value: "45 days", label: "Submission to acceptance" },
   { value: "7 days", label: "Acceptance to online publication" },
 ];
 
@@ -144,12 +144,12 @@ export default function HomePage() {
               </div>
             ))}
             <div>
-              <dt className="font-medium text-foreground">ISSN</dt>
-              <dd className="text-muted-foreground">XXXX-XXXX</dd>
+              <dt className="font-medium text-foreground">Frequency</dt>
+              <dd className="text-muted-foreground">Semiannual</dd>
             </div>
             <div>
               <dt className="font-medium text-foreground">Starting Year</dt>
-              <dd className="text-muted-foreground">2026</dd>
+              <dd className="text-muted-foreground">2027</dd>
             </div>
 
             <div>

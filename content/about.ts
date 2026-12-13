@@ -22,8 +22,7 @@ export const about = {
         "adulteration and substitution",
         "herbal material identification and quality evaluation",
       ],
-      note:
-        "Ethnobotanical and ethnomedicinal studies are not a principal focus of the journal unless they contribute meaningfully to the scientific investigation, validation or development of herbal materials or products.",
+      note: "Ethnobotanical and ethnomedicinal studies are not a principal focus of the journal unless they contribute meaningfully to the scientific investigation, validation or development of herbal materials or products.",
     },
     {
       title: "Phytochemistry & Natural Products",
@@ -102,11 +101,11 @@ export const about = {
         "plant cell and tissue technologies",
         "advanced analytical and technological approaches",
       ],
-      note:
-        "Computational studies should have meaningful scientific relevance to herbal research and, where appropriate, biological or experimental support.",
+      note: "Computational studies should have meaningful scientific relevance to herbal research and, where appropriate, biological or experimental support.",
     },
     {
-      title: "Herbal Product Development, Clinical Translation & Regulatory Science",
+      title:
+        "Herbal Product Development, Clinical Translation & Regulatory Science",
       items: [
         "herbal product development",
         "product optimization",
@@ -118,8 +117,7 @@ export const about = {
         "clinically relevant development studies",
         "regulatory and quality frameworks relevant to herbal products",
       ],
-      note:
-        "Clinical research involving herbal products may be considered where it is scientifically relevant to the journal's scope and meets appropriate ethical and methodological standards.",
+      note: "Clinical research involving herbal products may be considered where it is scientifically relevant to the journal's scope and meets appropriate ethical and methodological standards.",
     },
   ],
   scientificPriorityIntro:
@@ -144,11 +142,11 @@ export const about = {
   ],
   journalInfo: [
     { label: "Journal Title", value: "Journal of Herbal Technologies" },
-    { label: "ISSN", value: "" },
+    // { label: "ISSN", value: "" },
     { label: "Online ISSN", value: "" },
     { label: "Publication Model", value: "Open Access" },
-    { label: "Publication Frequency", value: "" },
-    { label: "Publisher", value: "Oriental College of Pharmacy" },
+    { label: "Publication Frequency", value: "Semiannual" },
+    // { label: "Publisher", value: "Oriental College of Pharmacy" },
     { label: "Article Processing Charges", value: "" },
     { label: "Open Access License", value: "" },
   ],

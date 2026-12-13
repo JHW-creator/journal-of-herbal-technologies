@@ -116,17 +116,17 @@ export const editorial = {
   managing: [
     {
       role: "Managing and Technical Editor",
-      name: "Raj Mishra, B Pharm",
+      name: "Raj Mishra",
       details: [
-        "Jr. Key Account Manager",
-        "NOVITIOUS PHARMACEUTICAL PRIVATE LIMITED, 821/810, 8th Floor, Sun Gravitas, Nr. Shyamal Cross Road, Ahmedabad 380015, Gujarat, India",
+        "Executive – Sales & Business Development",
+        "Bioaltus Pharmaceuticals Pvt. Ltd., Suite 3, 10th Floor, Centaurus, Central Avenue, Ghodbunder Road, Hiranandani Estate, Thane West, Thane, Mumbai, Maharashtra, India.",
       ],
       image: "/brand/Editor/tech-editor.jpeg",
       imageAlt: "Raj Mishra",
     },
     {
       role: "Managing and Technical Editor",
-      name: "Krishna Prajapati, B Pharm",
+      name: "Krishna Prajapati",
       details: [
         "Medical Content Writer & Editorial Coordinator",
         "Paradigm Infocom Private Ltd, Sai Sadan Apt, Janmbhoomi Marg, Fort, Mumbai, Maharashtra, India.",
