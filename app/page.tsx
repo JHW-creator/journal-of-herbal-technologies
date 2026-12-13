@@ -259,14 +259,14 @@ export default function HomePage() {
 
           {/* Editorial Leadership */}
           <article className="flex min-w-0 gap-4 border-t border-green-forest/30 pt-6 md:border-l md:border-t-0 md:px-6 md:pt-0">
-            <Image
+            {/* <Image
               src={chief.image}
               alt={chief.imageAlt}
               width={72}
               height={80}
               sizes="72px"
               className="h-20 w-[4.5rem] shrink-0 rounded-sm object-cover object-top"
-            />
+            /> */}
 
             <div className="min-w-0">
               <h2 className="text-lg font-semibold text-green-deep">
