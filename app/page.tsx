@@ -33,7 +33,7 @@ const highlights = [
 ];
 
 const timelines = [
-  { value: "7 days", label: "Assign editorial" },
+  // { value: "7 days", label: "Assign editorial" },
   { value: "7 days", label: "Submission to first decision" },
   { value: "30 days", label: "Submission to peer-review decision" },
   { value: "45 days", label: "Submission to acceptance" },

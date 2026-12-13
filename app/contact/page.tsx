@@ -56,7 +56,7 @@ export default function ContactPage() {
           </p>
         </article>
 
-        {/* <article className="rounded-2xl border border-border bg-card p-6">
+        <article className="rounded-2xl border border-border bg-card p-6">
           <h2 className="font-display text-2xl font-semibold">
             {contact.publisher.title}
           </h2>
@@ -72,7 +72,16 @@ export default function ContactPage() {
           <p className="mt-1 text-sm leading-relaxed text-foreground">
             {contact.publisher.address}
           </p>
-        </article> */}
+          <p className="mt-1 text-sm leading-relaxed text-foreground">
+            {contact.publisher.address2}
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-foreground">
+            {contact.publisher.name2}
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-foreground">
+            {contact.publisher.address2}
+          </p>
+        </article>
       </div>
 
       <section className="mt-10">
