@@ -151,7 +151,7 @@ export const about = {
     { label: "Open Access License", value: "" },
   ],
   institutional: [
-    "Journal of Herbal Technologies is associated with Oriental College of Pharmacy as an institutional association.",
+    "Journal of Herbal Technologies is associated with Oriental College of Pharmacy, Sanpada, Navi Mumbai as an institutional association.",
     "The institution provides academic support and continuity to the journal while maintaining separation between institutional support and individual editorial decisions.",
     "Editorial decisions concerning individual manuscripts are made through the journal's editorial process and are not subject to institutional interference.",
   ],

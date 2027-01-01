@@ -136,7 +136,7 @@ export const editorial = {
     },
   ] satisfies BoardPerson[],
   independence: [
-    "JHT is institutionally associated with Oriental College of Pharmacy. Institutional association does not determine the scientific outcome of individual manuscripts.",
+    "JHT is institutionally associated with Oriental College of Pharmacy, Sanpada, Navi Mumbai. Institutional association does not determine the scientific outcome of individual manuscripts.",
     "Editors are responsible for editorial decisions based on scientific quality, relevance, methodological soundness, ethical standards and the journal's scope.",
   ],
 };
